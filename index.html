@@ -1,0 +1,610 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>RareCellX | AI for Single-Cell Disease Insight</title>
+  <meta name="description" content="A research pipeline that classifies disease state from single-cell RNA-seq data and explains the genes behind it." />
+  <meta name="theme-color" content="#07080a" />
+  <meta name="robots" content="index, follow" />
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="canonical" href="https://rarecellx.com/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="RareCellX" />
+  <meta property="og:title" content="RareCellX | AI for Single-Cell Disease Insight" />
+  <meta property="og:description" content="See disease one cell at a time. RareCellX classifies disease state from scRNA-seq data, highlights the genes behind each result, and explains them in plain English." />
+  <meta property="og:url" content="https://rarecellx.com/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="RareCellX | AI for Single-Cell Disease Insight" />
+  <meta name="twitter:description" content="A research pipeline that classifies disease state from single-cell RNA-seq data and explains the genes behind it." />
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "RareCellX",
+      "url": "https://rarecellx.com/",
+      "description": "A research prototype that classifies disease state from single-cell RNA-seq data and explains the genes behind it.",
+      "foundingLocation": "Jaipur, India",
+      "email": "hello@rarecellx.com"
+    }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="wrap nav-shell">
+      <a class="brand" href="#top" aria-label="RareCellX home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <circle cx="11.5" cy="11" r="6.2" fill="currentColor" opacity=".9" />
+            <circle cx="22.5" cy="12.5" r="3.6" fill="currentColor" opacity=".4" />
+            <circle cx="14" cy="23" r="3" fill="currentColor" opacity=".4" />
+            <circle cx="23.2" cy="22.6" r="2.4" fill="#c9ef7d" />
+          </svg>
+        </span>
+        <span class="brand-name">RareCellX</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#how">How it works</a>
+        <a href="#results">Results</a>
+        <a href="#vision">Vision</a>
+        <a href="#team">Team</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm" href="#contact">
+          Request a demo
+          <svg class="arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9M8.5 3.5 13 8l-4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu-inner" aria-label="Mobile">
+      <a href="#how">How it works</a>
+      <a href="#results">Results</a>
+      <a href="#vision">Vision</a>
+      <a href="#team">Team</a>
+      <a class="btn btn-primary" href="#contact">Request a demo</a>
+      <p class="mobile-menu-note">Research prototype · Starting with Type 1 Diabetes</p>
+    </nav>
+  </div>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top">
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">
+            <span class="eyebrow-dot"></span>
+            AI for single-cell biology
+          </p>
+
+          <h1 class="reveal" style="--d:.06s">
+            See disease <em>one cell</em> at a time.
+          </h1>
+
+          <p class="lede reveal" style="--d:.12s">
+            RareCellX classifies disease state from single-cell RNA sequencing data,
+            highlights the genes behind each result, and explains them in plain English.
+          </p>
+
+          <div class="hero-actions reveal" style="--d:.18s">
+            <a class="btn btn-primary" href="#contact">
+              Request a demo
+              <svg class="arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9M8.5 3.5 13 8l-4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="#how">
+              See how it works
+              <svg class="arrow down" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 3v9M3.5 8.5 8 13l4.5-4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+
+          <p class="trust reveal" style="--d:.24s">
+            <span class="trust-dot"></span>
+            Research prototype
+            <span class="sep">·</span>
+            Starting with Type 1 Diabetes
+          </p>
+        </div>
+
+        <div class="hero-visual reveal" style="--d:.14s">
+          <div class="specimen">
+            <div class="specimen-top">
+              <span class="mono-label">Pancreatic islet · scRNA-seq</span>
+              <span class="live"><i></i>Live view</span>
+            </div>
+
+            <div class="plot" id="plot">
+              <canvas id="cellCanvas" aria-hidden="true"></canvas>
+              <span class="cluster-tag tag-beta">Beta</span>
+              <span class="cluster-tag tag-alpha">Alpha</span>
+              <span class="cluster-tag tag-ductal">Ductal</span>
+              <span class="cluster-tag tag-immune">Immune</span>
+            </div>
+
+            <div class="specimen-foot">
+              <span>HPAP · human islets</span>
+              <span class="legend">
+                <i class="dot accent"></i>Disease-associated
+                <i class="dot"></i>Other
+              </span>
+            </div>
+          </div>
+
+          <div class="float-card" aria-hidden="true">
+            <div class="float-head">
+              <span>Gene attention</span>
+              <span class="sample-tag">sample</span>
+            </div>
+            <div class="gene-row">
+              <span class="gene-name">INS</span>
+              <span class="gene-bar"><i style="width: 92%"></i></span>
+            </div>
+            <div class="gene-row">
+              <span class="gene-name">GAD2</span>
+              <span class="gene-bar"><i style="width: 78%"></i></span>
+            </div>
+            <div class="gene-row">
+              <span class="gene-name">PTPRN</span>
+              <span class="gene-bar"><i style="width: 64%"></i></span>
+            </div>
+            <div class="float-foot">Top 15 genes · per cell type</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <div class="tech-strip reveal">
+          <span class="tech-label">Built with</span>
+          <span class="tech-items">
+            <span>Geneformer 316M</span>
+            <span class="tech-sep"></span>
+            <span>MedGemma 4B</span>
+            <span class="tech-sep"></span>
+            <span>HPAP single-cell data</span>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROBLEM ================= -->
+    <section class="section" id="problem">
+      <div class="wrap problem-grid">
+        <div class="problem-head">
+          <p class="kicker reveal"><span></span>The problem</p>
+          <h2 class="reveal" style="--d:.05s">
+            The data is rich.<br />
+            <span class="dim">The answers are buried.</span>
+          </h2>
+        </div>
+
+        <div class="problem-body">
+          <p class="reveal" style="--d:.1s">
+            Single-cell sequencing measures gene activity in thousands of individual
+            cells. Turning that into something a researcher or clinician can understand
+            takes specialist skills and time.
+          </p>
+
+          <ul class="problem-tags reveal" style="--d:.16s">
+            <li><span>01</span>Specialist analysis</li>
+            <li><span>02</span>Manual gene review</li>
+            <li><span>03</span>Slow interpretation</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SOLUTION ================= -->
+    <section class="section" id="solution">
+      <div class="wrap">
+        <div class="section-head split">
+          <div>
+            <p class="kicker reveal"><span></span>The solution</p>
+            <h2 class="reveal" style="--d:.05s">From raw cells to readable insight.</h2>
+          </div>
+          <p class="section-sub reveal" style="--d:.1s">
+            Three layers of interpretation, one pipeline. Every step keeps the
+            underlying evidence visible.
+          </p>
+        </div>
+
+        <div class="solution-grid">
+          <article class="card spotlight reveal">
+            <div class="card-top">
+              <span class="card-icon">
+                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <rect x="2.5" y="2.5" width="6" height="6" rx="1.6" stroke="currentColor" stroke-width="1.4" />
+                  <rect x="11.5" y="2.5" width="6" height="6" rx="1.6" stroke="currentColor" stroke-width="1.4" opacity=".5" />
+                  <rect x="2.5" y="11.5" width="6" height="6" rx="1.6" stroke="currentColor" stroke-width="1.4" opacity=".5" />
+                  <path d="M12 14.5l1.8 1.8 3.7-3.9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span class="card-num">01</span>
+            </div>
+            <h3>Classify</h3>
+            <p>A fine-tuned foundation model predicts the disease state of each cell.</p>
+            <div class="mini-states">
+              <div class="state-bar"><i style="width: 94%"></i></div>
+              <div class="state-labels">
+                <span><i class="dot accent"></i>Disease-associated</span>
+                <span class="state-pct">per cell</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card spotlight reveal" style="--d:.08s">
+            <div class="card-top">
+              <span class="card-icon">
+                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <circle cx="9" cy="9" r="5.5" stroke="currentColor" stroke-width="1.4" />
+                  <path d="M13.2 13.2 17 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                  <path d="M9 6.2v5.6M6.2 9h5.6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" opacity=".55" />
+                </svg>
+              </span>
+              <span class="card-num">02</span>
+            </div>
+            <h3>Highlight</h3>
+            <p>See the top 15 genes the model attended to for each cell type.</p>
+            <div class="mini-genes">
+              <div class="mini-gene"><span>INS</span><i><b style="width: 88%"></b></i></div>
+              <div class="mini-gene"><span>GAD2</span><i><b style="width: 68%"></b></i></div>
+              <div class="mini-gene"><span>PTPRN</span><i><b style="width: 52%"></b></i></div>
+            </div>
+          </article>
+
+          <article class="card spotlight reveal" style="--d:.16s">
+            <div class="card-top">
+              <span class="card-icon">
+                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M3 5.5A2.5 2.5 0 0 1 5.5 3h9A2.5 2.5 0 0 1 17 5.5v6a2.5 2.5 0 0 1-2.5 2.5H9l-4 3v-3.2A2.5 2.5 0 0 1 3 11.5v-6Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
+                  <path d="M6.5 6.8h7M6.5 9.6h4.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" opacity=".55" />
+                </svg>
+              </span>
+              <span class="card-num">03</span>
+            </div>
+            <h3>Explain</h3>
+            <p>Get a plain-English summary of what those findings may mean.</p>
+            <div class="mini-quote">
+              <p>“Beta cells show elevated stress-response signalling.”</p>
+              <span>MedGemma · plain English</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HOW IT WORKS ================= -->
+    <section class="section" id="how">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker reveal"><span></span>How it works</p>
+          <h2 class="reveal" style="--d:.05s">Three steps. One clear pipeline.</h2>
+        </div>
+
+        <div class="steps">
+          <article class="step reveal">
+            <span class="step-num">01</span>
+            <h3>Read the cells.</h3>
+            <p>Geneformer 316M, fine-tuned on pancreatic single-cell data, classifies disease state.</p>
+            <span class="model-chip">Geneformer 316M</span>
+          </article>
+
+          <article class="step reveal" style="--d:.08s">
+            <span class="step-num">02</span>
+            <h3>Find the signal.</h3>
+            <p>Attention weights surface the genes that drew the model’s focus.</p>
+            <span class="model-chip">Attention weights</span>
+          </article>
+
+          <article class="step reveal" style="--d:.16s">
+            <span class="step-num">03</span>
+            <h3>Explain the result.</h3>
+            <p>MedGemma 4B turns the findings into plain-English clinical context.</p>
+            <span class="model-chip">MedGemma 4B</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= RESULTS ================= -->
+    <section class="section results" id="results">
+      <div class="results-glow" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="section-head split results-head">
+          <div>
+            <p class="kicker reveal"><span></span>Early results</p>
+            <h2 class="reveal" style="--d:.05s">Promising early results.</h2>
+          </div>
+          <span class="badge reveal" style="--d:.1s">
+            <i></i>Internal evaluation · Epoch 1 checkpoint
+          </span>
+        </div>
+
+        <div class="results-grid">
+          <div class="stat-grid">
+            <div class="stat reveal">
+              <div class="stat-value"><span class="count" data-count="98.73" data-decimals="2">98.73</span><span class="stat-suffix">%</span></div>
+              <div class="stat-label">Accuracy</div>
+            </div>
+            <div class="stat reveal" style="--d:.06s">
+              <div class="stat-value"><span class="count" data-count="0.981" data-decimals="3">0.981</span></div>
+              <div class="stat-label">F1 score</div>
+            </div>
+            <div class="stat reveal" style="--d:.12s">
+              <div class="stat-value"><span class="count" data-count="0.9994" data-decimals="4">0.9994</span></div>
+              <div class="stat-label">AUROC</div>
+            </div>
+            <div class="stat reveal" style="--d:.18s">
+              <div class="stat-value"><span class="count" data-count="68700" data-decimals="0" data-sep="true">68,700</span></div>
+              <div class="stat-label">Human pancreatic cells in the source dataset</div>
+            </div>
+          </div>
+
+          <figure class="roc-card reveal" style="--d:.1s">
+            <div class="roc-head">
+              <span class="mono-label">ROC curve</span>
+              <span class="roc-score">AUROC 0.9994</span>
+            </div>
+
+            <div class="roc-plot">
+              <svg viewBox="0 0 340 250" role="img" aria-label="ROC curve showing near-perfect classification performance">
+                <defs>
+                  <linearGradient id="rocFill" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#c9ef7d" stop-opacity=".22" />
+                    <stop offset="100%" stop-color="#c9ef7d" stop-opacity="0" />
+                  </linearGradient>
+                </defs>
+
+                <g class="roc-grid">
+                  <line x1="40" y1="20" x2="40" y2="210" />
+                  <line x1="40" y1="210" x2="320" y2="210" />
+                  <line x1="40" y1="162.5" x2="320" y2="162.5" />
+                  <line x1="40" y1="115" x2="320" y2="115" />
+                  <line x1="40" y1="67.5" x2="320" y2="67.5" />
+                  <line x1="110" y1="20" x2="110" y2="210" />
+                  <line x1="180" y1="20" x2="180" y2="210" />
+                  <line x1="250" y1="20" x2="250" y2="210" />
+                </g>
+
+                <line class="roc-diagonal" x1="40" y1="210" x2="320" y2="20" />
+                <path class="roc-area" d="M40 210 C 58 90, 74 34, 120 27 C 170 20, 240 22, 320 20 L320 210 Z" fill="url(#rocFill)" />
+                <path class="roc-line" pathLength="1" d="M40 210 C 58 90, 74 34, 120 27 C 170 20, 240 22, 320 20" />
+
+                <text class="roc-tick" x="34" y="214" text-anchor="end">0</text>
+                <text class="roc-tick" x="34" y="24" text-anchor="end">1.0</text>
+                <text class="roc-tick" x="40" y="228" text-anchor="middle">0</text>
+                <text class="roc-tick" x="320" y="228" text-anchor="middle">1.0</text>
+                <text class="roc-axis" x="180" y="246" text-anchor="middle">False positive rate</text>
+                <text class="roc-axis" transform="translate(14 115) rotate(-90)" text-anchor="middle">True positive rate</text>
+              </svg>
+            </div>
+
+            <figcaption>Internal evaluation only. Not clinically validated.</figcaption>
+          </figure>
+        </div>
+
+        <p class="footnote reveal">
+          Internal evaluation of the epoch 1 checkpoint. Not clinically validated.
+          Data: Human Pancreas Analysis Program (HPAP), Fasolino et al.,
+          <em>Nature Metabolism</em>, 2022, accessed via CZ CELLxGENE.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= WHO IT'S FOR ================= -->
+    <section class="section" id="audience">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker reveal"><span></span>Who it’s for</p>
+          <h2 class="reveal" style="--d:.05s">Built for the people closest to the data.</h2>
+        </div>
+
+        <div class="audience-grid">
+          <article class="audience reveal">
+            <span class="audience-icon">
+              <svg viewBox="0 0 22 22" fill="none" aria-hidden="true">
+                <path d="M8 3h6M9.5 3v5.2L5.6 15a2.4 2.4 0 0 0 2.1 3.5h6.6a2.4 2.4 0 0 0 2.1-3.5l-3.9-6.8V3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M7.2 12.5h7.6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" opacity=".5" />
+              </svg>
+            </span>
+            <div>
+              <h3>Researchers</h3>
+              <p>Move from sequencing data to testable questions.</p>
+            </div>
+            <span class="audience-index">01</span>
+          </article>
+
+          <article class="audience reveal" style="--d:.06s">
+            <span class="audience-icon">
+              <svg viewBox="0 0 22 22" fill="none" aria-hidden="true">
+                <path d="M11 19s-6.5-4.1-6.5-9A3.8 3.8 0 0 1 11 7.4 3.8 3.8 0 0 1 17.5 10c0 4.9-6.5 9-6.5 9Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
+                <path d="M8.4 11h1.8l1-2 1.4 4 1-2h1.8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity=".7" />
+              </svg>
+            </span>
+            <div>
+              <h3>Clinical scientists</h3>
+              <p>Explore disease signals with explanations you can inspect.</p>
+            </div>
+            <span class="audience-index">02</span>
+          </article>
+
+          <article class="audience reveal" style="--d:.12s">
+            <span class="audience-icon">
+              <svg viewBox="0 0 22 22" fill="none" aria-hidden="true">
+                <path d="M7.5 12.5 5 15a2.8 2.8 0 0 0 4 4l2.5-2.5M14.5 9.5 17 7a2.8 2.8 0 0 0-4-4l-2.5 2.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+                <path d="m8 14 6-6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" opacity=".6" />
+              </svg>
+            </span>
+            <div>
+              <h3>Collaborators</h3>
+              <p>Help us validate the pipeline on new datasets.</p>
+            </div>
+            <span class="audience-index">03</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= VISION ================= -->
+    <section class="section" id="vision">
+      <div class="wrap">
+        <div class="vision-panel reveal">
+          <div class="vision-content">
+            <p class="kicker dark"><span></span>Vision</p>
+            <h2>Starting with Type 1 Diabetes.<br />Looking toward rare disease.</h2>
+            <p>
+              About 9.5 million people live with Type 1 Diabetes, including about
+              990,000 in India. Around 300 million live with a rare disease. Our goal
+              is to extend this approach to conditions where answers are harder to find.
+            </p>
+          </div>
+
+          <div class="vision-stats">
+            <div class="vision-stat">
+              <span class="vision-number">9.5M</span>
+              <span class="vision-label">people living with Type 1 Diabetes worldwide</span>
+            </div>
+            <div class="vision-stat">
+              <span class="vision-number">990K</span>
+              <span class="vision-label">of them in India</span>
+            </div>
+            <div class="vision-stat">
+              <span class="vision-number">300M</span>
+              <span class="vision-label">people living with a rare disease</span>
+            </div>
+          </div>
+
+          <p class="vision-source">Figures are rounded public estimates.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TEAM ================= -->
+    <section class="section" id="team">
+      <div class="wrap">
+        <div class="section-head split">
+          <div>
+            <p class="kicker reveal"><span></span>Team</p>
+            <h2 class="reveal" style="--d:.05s">Built in Jaipur.</h2>
+          </div>
+          <span class="location-chip reveal" style="--d:.1s">
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 14s4.5-3.6 4.5-7A4.5 4.5 0 0 0 3.5 7c0 3.4 4.5 7 4.5 7Z" stroke="currentColor" stroke-width="1.3" /><circle cx="8" cy="6.8" r="1.6" stroke="currentColor" stroke-width="1.3" /></svg>
+            Jaipur, India
+          </span>
+        </div>
+
+        <div class="team-grid">
+          <article class="team-card reveal">
+            <span class="avatar avatar-a">YN</span>
+            <h3>Yajvendra <span class="team-alias">(Nikky)</span></h3>
+            <p>Co-founder · AI &amp; Product</p>
+          </article>
+
+          <article class="team-card reveal" style="--d:.06s">
+            <span class="avatar avatar-b">AP</span>
+            <h3>Ananya Panday</h3>
+            <p>Co-founder · Research &amp; Data</p>
+          </article>
+
+          <article class="team-card reveal" style="--d:.12s">
+            <span class="avatar avatar-c">AS</span>
+            <h3>Aanchal Sharma</h3>
+            <p>Co-founder · Clinical &amp; Partnerships</p>
+          </article>
+
+          <article class="team-card reveal" style="--d:.18s">
+            <span class="avatar avatar-d">PS</span>
+            <h3>Mrs. Pratibha Soni</h3>
+            <p>Faculty guide</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FINAL CTA ================= -->
+    <section class="section cta-section" id="contact">
+      <div class="wrap">
+        <div class="cta-panel reveal">
+          <div class="cta-dots" aria-hidden="true"></div>
+          <p class="kicker reveal"><span></span>Get involved</p>
+          <h2>Help us put single-cell insight to work.</h2>
+          <p class="cta-body">
+            We’re looking for research partners, mentors and early supporters.
+          </p>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="mailto:hello@rarecellx.com?subject=Partnering%20with%20RareCellX">
+              Partner with us
+              <svg class="arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9M8.5 3.5 13 8l-4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="email-link" href="mailto:hello@rarecellx.com">hello@rarecellx.com</a>
+          </div>
+          <p class="cta-note">Research prototype · Not for clinical use</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="#top" aria-label="RareCellX home">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none">
+                <circle cx="11.5" cy="11" r="6.2" fill="currentColor" opacity=".9" />
+                <circle cx="22.5" cy="12.5" r="3.6" fill="currentColor" opacity=".4" />
+                <circle cx="14" cy="23" r="3" fill="currentColor" opacity=".4" />
+                <circle cx="23.2" cy="22.6" r="2.4" fill="#c9ef7d" />
+              </svg>
+            </span>
+            <span class="brand-name">RareCellX</span>
+          </a>
+          <p>Clarity, cell by cell.</p>
+        </div>
+
+        <nav class="footer-links" aria-label="Footer">
+          <a href="#how">How it works</a>
+          <a href="#results">Results</a>
+          <a href="#team">Team</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+
+      <p class="disclaimer">
+        RareCellX is a research prototype. It is not a medical device and must not be
+        used for diagnosis or treatment decisions.
+      </p>
+
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> RareCellX</span>
+        <span>Made in Jaipur, India</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
