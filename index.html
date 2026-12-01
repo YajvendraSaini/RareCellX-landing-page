@@ -36,7 +36,7 @@
       "url": "https://rarecellx.com/",
       "description": "A research prototype that classifies disease state from single-cell RNA-seq data and explains the genes behind it.",
       "foundingLocation": "Jaipur, India",
-      "email": "hello@rarecellx.com"
+      "email": "founder@rarecellx.app"
     }
   </script>
 </head>
@@ -67,10 +67,13 @@
       </nav>
 
       <div class="nav-actions">
-        <a class="btn btn-primary btn-sm" href="#contact">
+        <button class="btn btn-primary btn-sm" type="button" aria-haspopup="dialog"
+                data-cal-link="yajvendra-saini-fxwbkx/15min"
+                data-cal-namespace="15min"
+                data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>
           Request a demo
           <svg class="arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9M8.5 3.5 13 8l-4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </a>
+        </button>
         <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
           <span></span><span></span>
         </button>
@@ -84,7 +87,10 @@
       <a href="#results">Results</a>
       <a href="#vision">Vision</a>
       <a href="#team">Team</a>
-      <a class="btn btn-primary" href="#contact">Request a demo</a>
+      <button class="btn btn-primary" type="button" aria-haspopup="dialog"
+              data-cal-link="yajvendra-saini-fxwbkx/15min"
+              data-cal-namespace="15min"
+              data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>Request a demo</button>
       <p class="mobile-menu-note">Research prototype · Starting with Type 1 Diabetes</p>
     </nav>
   </div>
@@ -111,10 +117,13 @@
           </p>
 
           <div class="hero-actions reveal" style="--d:.18s">
-            <a class="btn btn-primary" href="#contact">
+            <button class="btn btn-primary" type="button" aria-haspopup="dialog"
+                    data-cal-link="yajvendra-saini-fxwbkx/15min"
+                    data-cal-namespace="15min"
+                    data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>
               Request a demo
               <svg class="arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9M8.5 3.5 13 8l-4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </a>
+            </button>
             <a class="btn btn-ghost" href="#how">
               See how it works
               <svg class="arrow down" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 3v9M3.5 8.5 8 13l4.5-4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -504,41 +513,23 @@
     <!-- ================= TEAM ================= -->
     <section class="section" id="team">
       <div class="wrap">
-        <div class="section-head split">
-          <div>
+        <div class="team-layout">
+          <div class="team-intro">
             <p class="kicker reveal"><span></span>Team</p>
             <h2 class="reveal" style="--d:.05s">Built in Jaipur.</h2>
+            <span class="location-chip reveal" style="--d:.1s">
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 14s4.5-3.6 4.5-7A4.5 4.5 0 0 0 3.5 7c0 3.4 4.5 7 4.5 7Z" stroke="currentColor" stroke-width="1.3" /><circle cx="8" cy="6.8" r="1.6" stroke="currentColor" stroke-width="1.3" /></svg>
+              Jaipur, India
+            </span>
           </div>
-          <span class="location-chip reveal" style="--d:.1s">
-            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 14s4.5-3.6 4.5-7A4.5 4.5 0 0 0 3.5 7c0 3.4 4.5 7 4.5 7Z" stroke="currentColor" stroke-width="1.3" /><circle cx="8" cy="6.8" r="1.6" stroke="currentColor" stroke-width="1.3" /></svg>
-            Jaipur, India
-          </span>
-        </div>
 
-        <div class="team-grid">
-          <article class="team-card reveal">
-            <span class="avatar avatar-a">YN</span>
-            <h3>Yajvendra <span class="team-alias">(Nikky)</span></h3>
-            <p>Co-founder · AI &amp; Product</p>
-          </article>
-
-          <article class="team-card reveal" style="--d:.06s">
-            <span class="avatar avatar-b">AP</span>
-            <h3>Ananya Panday</h3>
-            <p>Co-founder · Research &amp; Data</p>
-          </article>
-
-          <article class="team-card reveal" style="--d:.12s">
-            <span class="avatar avatar-c">AS</span>
-            <h3>Aanchal Sharma</h3>
-            <p>Co-founder · Clinical &amp; Partnerships</p>
-          </article>
-
-          <article class="team-card reveal" style="--d:.18s">
-            <span class="avatar avatar-d">PS</span>
-            <h3>Mrs. Pratibha Soni</h3>
-            <p>Faculty guide</p>
-          </article>
+          <div class="team-grid">
+            <article class="team-card team-card--solo reveal" style="--d:.08s">
+              <span class="avatar avatar-a">YN</span>
+              <h3>Yajvendra Saini <span class="team-alias"></span></h3>
+              <p>Co-founder · AI &amp; Product</p>
+            </article>
+          </div>
         </div>
       </div>
     </section>
@@ -554,11 +545,11 @@
             We’re looking for research partners, mentors and early supporters.
           </p>
           <div class="cta-actions">
-            <a class="btn btn-primary" href="mailto:hello@rarecellx.com?subject=Partnering%20with%20RareCellX">
+            <a class="btn btn-primary" href="mailto:founder@rarecellx.app?subject=Partnering%20with%20RareCellX">
               Partner with us
               <svg class="arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9M8.5 3.5 13 8l-4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </a>
-            <a class="email-link" href="mailto:hello@rarecellx.com">hello@rarecellx.com</a>
+            <a class="email-link" href="mailto:founder@rarecellx.app">founder@rarecellx.app</a>
           </div>
           <p class="cta-note">Research prototype · Not for clinical use</p>
         </div>
@@ -604,6 +595,15 @@
       </div>
     </div>
   </footer>
+
+  <!-- Cal.com element-click embed: opens on any [data-cal-link] element -->
+  <script type="text/javascript">
+    (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if (typeof namespace === "string") { cal.ns[namespace] = cal.ns[namespace] || api; p(cal.ns[namespace], ar); p(cal, ["initNamespace", namespace]); } else p(cal, ar); return; } p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+    Cal("init", "15min", { origin: "https://app.cal.com" });
+    Cal.config = Cal.config || {};
+    Cal.config.forwardQueryParams = true;
+    Cal.ns["15min"]("ui", { hideEventTypeDetails: false, layout: "month_view" });
+  </script>
 
   <script src="main.js"></script>
 </body>

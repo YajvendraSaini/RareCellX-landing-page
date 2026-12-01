@@ -43,7 +43,7 @@
       setMenu(menuToggle.getAttribute("aria-expanded") !== "true");
     });
 
-    $$("a", mobileMenu).forEach((link) => {
+    $$("a, [data-cal-link]", mobileMenu).forEach((link) => {
       link.addEventListener("click", () => setMenu(false));
     });
 

@@ -217,6 +217,8 @@ ul {
   letter-spacing: -0.01em;
   white-space: nowrap;
   cursor: pointer;
+  appearance: none;
+  background: none;
   transition: background 0.25s var(--ease), color 0.25s var(--ease),
     border-color 0.25s var(--ease), transform 0.25s var(--ease),
     box-shadow 0.25s var(--ease);
@@ -1520,9 +1522,29 @@ ul {
 
 /* ---------- Team ---------- */
 
+.team-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 460px);
+  gap: 64px;
+  align-items: center;
+}
+
+.team-intro h2 {
+  margin-top: 18px;
+  font-size: clamp(2.1rem, 4vw, 3.25rem);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+.team-intro .location-chip {
+  margin-top: 20px;
+}
+
 .team-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: minmax(0, 1fr);
   gap: 14px;
 }
 
@@ -1556,19 +1578,35 @@ ul {
   color: #d9f2a5;
 }
 
-.avatar-b {
-  background: linear-gradient(135deg, #2a2438, #15121c);
-  color: #cfc6ff;
+.team-card--solo {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-rows: auto auto;
+  align-items: center;
+  column-gap: 18px;
+  padding: 28px;
 }
 
-.avatar-c {
-  background: linear-gradient(135deg, #1c3030, #101a1a);
-  color: #b6e6da;
+.team-card--solo .avatar {
+  grid-column: 1;
+  grid-row: 1 / span 2;
+  width: 60px;
+  height: 60px;
+  font-size: 14px;
 }
 
-.avatar-d {
-  background: linear-gradient(135deg, #332a1c, #1a1610);
-  color: #f0d9b0;
+.team-card--solo h3,
+.team-card--solo p {
+  grid-column: 2;
+}
+
+.team-card--solo h3 {
+  margin: 0 0 5px;
+  font-size: 18px;
+}
+
+.team-card--solo p {
+  font-size: 13px;
 }
 
 .team-card h3 {
@@ -1928,8 +1966,14 @@ ul {
     padding: 44px 36px;
   }
 
+  .team-layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    align-items: start;
+  }
+
   .team-grid {
-    grid-template-columns: 1fr 1fr;
+    max-width: 520px;
   }
 }
 
@@ -2096,7 +2140,7 @@ ul {
   }
 
   .team-grid {
-    grid-template-columns: 1fr;
+    max-width: none;
   }
 
   .team-card {

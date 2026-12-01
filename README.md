@@ -29,33 +29,37 @@ sitemap.xml   single-page sitemap
 
 These items are intentionally left for the team to confirm:
 
-1. **Team roles** — the roles in `index.html` are placeholders:
+1. **Team role** — the role in `index.html` is a placeholder:
    - Yajvendra (Nikky) · AI & Product
-   - Ananya Panday · Research & Data
-   - Aanchal Sharma · Clinical & Partnerships
-   - Mrs. Pratibha Soni · Faculty guide
 
-   Replace them with confirmed roles and get consent from everyone named.
+   Confirm the role and get consent before publishing. Add more people as
+   additional `.team-card` articles if the team grows.
 
-2. **Contact email** — `hello@rarecellx.com` is a placeholder used in the CTA and
-   footer. Search `index.html` for `hello@rarecellx.com` and replace it.
+2. **Contact email** — the site uses `founder@rarecellx.app` in the CTA.
+   Confirm the inbox is monitored before launch.
 
-3. **Results** — the metrics are shown as the epoch 1 internal evaluation, with a
+3. **Demo booking** — every "Request a demo" button is a `<button>` that opens the
+   Cal.com element-click popup for `yajvendra-saini-fxwbkx/15min`; it does not
+   navigate or open a new tab. To use a different event type, update the
+   `data-cal-link` / `data-cal-namespace` attributes on all three buttons. The
+   embed script is inline near the end of `index.html`.
+
+4. **Results** — the metrics are shown as the epoch 1 internal evaluation, with a
    "not clinically validated" caveat in the section and footnote. Confirm the test
    donors were fully held out from training. If not, remove the `#results` section
    (and its nav/footer links) until the numbers are re-run.
 
-4. **Explanations and gene highlighting** — confirm the attention-weight highlighting
+5. **Explanations and gene highlighting** — confirm the attention-weight highlighting
    and MedGemma summaries work end to end. The copy says attention "surfaces genes
    that drew the model's focus" — avoid implying causation.
 
-5. **Market figures** — 9.5M / 990K / 300M are shown with "rounded public estimates."
+6. **Market figures** — 9.5M / 990K / 300M are shown with "rounded public estimates."
    Verify them and replace that line with real source citations.
 
-6. **Model and data terms** — check the usage/licensing terms for Geneformer,
+7. **Model and data terms** — check the usage/licensing terms for Geneformer,
    MedGemma and the HPAP data before a public launch.
 
-7. **Social preview** — `og:image` / `twitter:image` are not set. Add a 1200×630
+8. **Social preview** — `og:image` / `twitter:image` are not set. Add a 1200×630
    image and absolute URLs once the domain is live. Also update `canonical`,
    `og:url`, the JSON-LD URL, `robots.txt` and `sitemap.xml` if the domain
    differs from `rarecellx.com`.
